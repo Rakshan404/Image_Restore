@@ -1,0 +1,11 @@
+.DS_Store
+__pycache__/
+*.pyc
+venv/
+data/
+checkpoints/
+test_outputs/
+failure_inspect/
+spot_check/
+val_check/
+submission/Bitheads.zip
